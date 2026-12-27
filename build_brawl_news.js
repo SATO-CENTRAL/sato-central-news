@@ -183,6 +183,7 @@ async function editWithGemini(candidates) {
         const v = map.get(orig.sourceUrl);
         if (!v) { edited.push(orig); continue; }
         if (v.isBS !== true || v.isAd === true || v.isMeme === true) continue;
+        if (/\bhay\s*day\b/i.test(`${v.title || ""} ${v.text || ""} ${orig.title || ""}`) && !/brawl|бравл/i.test(`${v.title || ""} ${v.text || ""} ${orig.title || ""}`)) continue;
         const tag = VALID_TAGS.has(v.tag) ? v.tag : orig.tag;
         let verdict = VALID_VERDICTS.has(v.verdict) ? v.verdict : orig.verdict;
         if (orig.trustTier === "community" && tag === "MEDIA" && verdict === "FALSE") verdict = "RUMOR";
@@ -208,8 +209,20 @@ function enforceTrustAndDedup(items, maxItems = 50) {
   const rank = (i) => (i.trustTier === "official" ? 2 : 1);
   const norm = items.map((item) => {
     const c = { ...item }; delete c.rawDraft;
+    if (!c.trustTier) {
+      if (/^(supercell|youtube):/i.test(c.source || "")) c.trustTier = "official";
+      else if (/^tg:/i.test(c.source || "")) c.trustTier = "community";
+      else c.trustTier = "community";
+    }
+    if (!c.id) {
+      const basis = c.sourceUrl || c.title || String(Date.now());
+      c.id = "echo-" + Buffer.from(basis).toString("base64url").slice(0, 14);
+    }
     if (c.trustTier !== "official" && c.verdict === "TRUE" && !/(официальн|анонс|релиз|старт|выш[её]л)/i.test(`${c.title || ""} ${c.text || ""}`)) {
-      c.verdict = "RUMOR"; c.verdictReason = c.verdictReason || "Не подтверждено официальным источником";
+      c.verdict = "RUMOR";
+    }
+    if (c.trustTier !== "official" && c.verdict === "RUMOR" && /(подтвержден|официальн|запущен)/i.test(c.verdictReason || "")) {
+      c.verdictReason = "Источник сообщества (TG): требует официального подтверждения";
     }
     return c;
   }).sort((a, b) => rank(b) - rank(a) || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0));
