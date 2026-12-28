@@ -65,7 +65,7 @@ const scrubAdNoise = (raw = "") => String(raw || "")
 function isJunkBeforeAi(raw = "") {
   const s = String(raw || "").trim();
   if (s.length < 25) return true;
-  if (/(#meme\b|#memes\b|#humor\b|#shitpost\b|мем\b|прикол|нарезка|тир.?лист|tier.?list|оцениваю|кто сильнее|го в дуо|ищу клуб|bsd\+|bsdmchat|bsdbrawlbot|bsddonatebot|купить\s+bsd|реклама|розыгрыш|giveaway|промокод|донат)/i.test(s)) {
+  if (/(#meme\b|#memes\b|#humor\b|#shitpost\b|мем\b|прикол|нарезка|shorts\b|knew who it was|тир.?лист|tier.?list|оцениваю|кто сильнее|го в дуо|ищу клуб|bsd\+|bsdmchat|bsdbrawlbot|bsddonatebot|купить\s+bsd|реклама|розыгрыш|giveaway|промокод|донат)/i.test(s)) {
     return true;
   }
   const urlCount = (s.match(/https?:\/\/\S+|t\.me\/\S+|@\w+/g) || []).length;
@@ -170,10 +170,12 @@ async function fetchTelegram(cfg) {
 }
 
 async function callAiEditor(prompt) {
-  try {
-    const r = await fetchWithRetry(PROXY_URL, { method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(AI_TIMEOUT_MS), body: JSON.stringify({ prompt }) }, 2);
-    if (r.ok) { const j = await r.json(); if (j && typeof j.text === "string" && j.text.trim()) return j.text; }
-  } catch (e) { console.warn("[WARN] proxy:", e.message); }
+  if (!process.env.GITHUB_ACTIONS) {
+    try {
+      const r = await fetchWithRetry(PROXY_URL, { method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(AI_TIMEOUT_MS), body: JSON.stringify({ prompt }) }, 2);
+      if (r.ok) { const j = await r.json(); if (j && typeof j.text === "string" && j.text.trim()) return j.text; }
+    } catch (e) { console.warn("[WARN] proxy:", e.message); }
+  }
   if (!GEMINI_API_KEY) throw new Error("AI proxy unavailable and GEMINI_API_KEY is not set");
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`;
   const r = await fetchWithRetry(endpoint, { method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY }, signal: AbortSignal.timeout(AI_TIMEOUT_MS), body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }) }, 3);
@@ -188,11 +190,10 @@ async function editWithGemini(candidates) {
     const batch = candidates.slice(i, i + BATCH_SIZE);
     const payload = batch.map((p) => ({ url: p.sourceUrl, source: p.source, cleanDraft: scrubAdNoise(p.rawDraft || p.text || p.title).slice(0, 700) }));
     const prompt = [
-      "Ты жёсткий новостной фильтр для ленты Brawl Stars.",
-      "ПРОПУСКАЙ ТОЛЬКО реальные новости: обновления, балансные правки, анонсы, события, киберспорт, подтверждённые датамайны/сливы контента.",
-      "ОТКЛОНЯЙ (isNews=false): мемы, шутки, арты без инфоповода, тир-листы, опросы, вопросы игроков, поздравления, рекламу, донат, ботов, чаты, рефки, призывы подписаться/купить.",
-      "Напиши КОРОТКОЕ описание на русском (1–2 предложения, до 160 символов): только суть факта, без эмодзи, хэштегов, ссылок, @упоминаний и слов 'пост/канал/источник'.",
-      "Для TG: verdict=TRUE только при официальном подтверждении, иначе RUMOR.",
+      "Ты строгий новостной фильтр для ленты Brawl Stars.",
+      "ПРОПУСКАЙ: обновления, патч-ноуты, баланс, анонсы, события, киберспорт, датамайны/сливы, годовщины и юбилеи бойцов.",
+      "ОТКЛОНЯЙ (isNews=false): мемы, шутки, Shorts/нарезки, угадайки/викторины, арты без повода, тир-листы, опросы, рекламу, донат, ботов, чаты, рефки.",
+      "Напиши КОРОТКОЕ описание на русском (1–2 предложения, до 160 символов): только суть факта, без эмодзи, хэштегов, ссылок и @упоминаний.",
       'Верни СТРОГО JSON-массив: [{"url":"...","isNews":true,"tag":"UPDATE|BALANCE|ESPORTS|EVENT|MEDIA","verdict":"TRUE|FALSE|RUMOR","verdictReason":"...","title":"...","text":"..."}]',
       "Данные: " + JSON.stringify(payload),
     ].join("\n");
