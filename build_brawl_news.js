@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-"use strict";
-const fs = require("fs");
+"use strict";const fs = require("fs");
 const path = require("path");
 
-const OUT_FILE = process.env.ECHO_OUT_FILE || "/sdcard/Download/echo_news.json";
+const crypto = require("crypto");
+const DEFAULT_OUT_FILE = process.env.GITHUB_ACTIONS ? path.join(process.cwd(), "echo_news.json") : "/sdcard/Download/echo_news.json";
+const OUT_FILE = process.env.ECHO_OUT_FILE || DEFAULT_OUT_FILE;
+
 const MAX_ITEMS = Number(process.env.ECHO_MAX_ITEMS || 50);
 const PROXY_URL = process.env.ECHO_AI_URL || "http://127.0.0.1:3000/api/ai";
 const AI_TIMEOUT_MS = Number(process.env.ECHO_AI_TIMEOUT_MS || 300000);
