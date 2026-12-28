@@ -1,44 +1,18 @@
 {
-  "updatedAt": "2026-12-28T09:47:53.054Z",
+  "updatedAt": "2026-12-28T10:00:58.597Z",
   "items": [
     {
       "id": "sc-aHR0cHM6Ly9z",
       "source": "supercell:brawlstars-news",
       "trustTier": "official",
-      "sourceUrl": "https://supercell.com/en/news/announcement/entertainment-and-partnerships/",
-      "publishedAt": "2026-12-28T09:47:23.931Z",
+      "sourceUrl": "https://supercell.com/en/news/announcement/hayday/",
+      "publishedAt": "2026-12-28T10:00:30.087Z",
       "thumbUrl": "https://supercell.com/_next/static/media/og_default.397a54a5.jpg",
       "tag": "UPDATE",
       "verdict": "TRUE",
       "verdictReason": "Официальная публикация Supercell",
-      "title": "Entertainment & Partnerships Announcements × Supercell",
-      "text": "Entertainment & Partnerships Announcements archive"
-    },
-    {
-      "id": "sc-aHR0cHM6Ly9z",
-      "source": "supercell:brawlstars-news",
-      "trustTier": "official",
-      "sourceUrl": "https://supercell.com/en/news/announcement/clashroyale/",
-      "publishedAt": "2026-12-28T09:47:23.913Z",
-      "thumbUrl": "https://supercell.com/_next/static/media/og_default.397a54a5.jpg",
-      "tag": "UPDATE",
-      "verdict": "TRUE",
-      "verdictReason": "Официальная публикация Supercell",
-      "title": "Clash Royale Announcements × Supercell",
-      "text": "Clash Royale Announcements archive"
-    },
-    {
-      "id": "sc-aHR0cHM6Ly9z",
-      "source": "supercell:brawlstars-news",
-      "trustTier": "official",
-      "sourceUrl": "https://supercell.com/en/news/announcement/boombeach/",
-      "publishedAt": "2026-12-28T09:47:23.878Z",
-      "thumbUrl": "https://supercell.com/_next/static/media/og_default.397a54a5.jpg",
-      "tag": "UPDATE",
-      "verdict": "TRUE",
-      "verdictReason": "Официальная публикация Supercell",
-      "title": "Boom Beach Announcements × Supercell",
-      "text": "Boom Beach Announcements archive"
+      "title": "Hay Day Announcements × Supercell",
+      "text": "Hay Day Announcements archive"
     },
     {
       "id": "tg-brawlstarslives-8306",
@@ -650,6 +624,32 @@
       "source": "tg:Brawlstars",
       "trustTier": "community",
       "id": "echo-aHR0cHM6Ly90Lm"
+    },
+    {
+      "id": "tg-brawlstars-2306",
+      "source": "tg:Brawlstars",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/brawlstars/2306",
+      "publishedAt": "2026-12-14T18:01:04+00:00",
+      "thumbUrl": "",
+      "tag": "UPDATE",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:Brawlstars",
+      "title": "✂️ Rock, paper, scissors in Brawl Stars? 😂 A best-of-3 1v1, played with Pins 👀 🎥 Credit: @itsjustolafbs – https://www",
+      "text": "✂️ Rock, paper, scissors in Brawl Stars? 😂 A best-of-3 1v1, played with Pins 👀 🎥 Credit: @itsjustolafbs – https://www.tiktok.com/@itsjustolafbs"
+    },
+    {
+      "id": "tg-brawlstars-2305",
+      "source": "tg:Brawlstars",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/brawlstars/2305",
+      "publishedAt": "2026-12-13T18:01:05+00:00",
+      "thumbUrl": "",
+      "tag": "UPDATE",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:Brawlstars",
+      "title": "👑 Rey one-shots the Heist safe 💥 Happy 8th Brawliversary! You can still pick Rey or Ruby for FREE in the Brawlidays ca",
+      "text": "👑 Rey one-shots the Heist safe 💥 Happy 8th Brawliversary! You can still pick Rey or Ruby for FREE in the Brawlidays calendar until December 16 🎁 🎥 Credit: @itsjustolafbs – https://www.tiktok.com/@itsjustolafbs"
     }
   ]
 }
