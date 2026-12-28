@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-"use strict";const fs = require("fs");
+"use strict";
+const fs = require("fs");
 const path = require("path");
 
 const crypto = require("crypto");
@@ -55,7 +56,22 @@ const decodeXml = (s = "") => String(s || "").replace(/&amp;/g, "&").replace(/&q
 const stripHtml = (h = "") => decodeXml(String(h || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 const isSafeHttpsUrl = (u = "") => { try { return new globalThis.URL(String(u || "")).protocol === "https:"; } catch { return false; } };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const scrubAdNoise = (raw = "") => String(raw || "").replace(/https?:\/\/\S+|t\.me\/\S+|@[a-zA-Z0-9_]{3,}/gi, " ").replace(/(промокод|промо|реф\.?\s*ссылк|купить\s+гемы|магазин\s+гем|деш[её]вый\s+донат|бот\s+для|розыгрыш|giveaway|spin|кейс)/gi, " ").replace(/\s+/g, " ").trim();
+const scrubAdNoise = (raw = "") => String(raw || "")
+  .replace(/https?:\/\/\S+|t\.me\/\S+|@[a-zA-Z0-9_]{3,}/gi, " ")
+  .replace(/(промокод|промо|реф\.?\s*ссылк|купить\s+гемы|магазин\s+гем|деш[её]вый\s+донат|бот\s+для|розыгрыш|giveaway|spin|кейс|bsd\+|bsdmchat|bsdbrawlbot|bsddonatebot|купить\s+bsd|реклама)/gi, " ")
+  .replace(/\s+/g, " ")
+  .trim();
+
+function isJunkBeforeAi(raw = "") {
+  const s = String(raw || "").trim();
+  if (s.length < 25) return true;
+  if (/(#meme\b|#memes\b|#humor\b|#shitpost\b|мем\b|прикол|нарезка|тир.?лист|tier.?list|оцениваю|кто сильнее|го в дуо|ищу клуб|bsd\+|bsdmchat|bsdbrawlbot|bsddonatebot|купить\s+bsd|реклама|розыгрыш|giveaway|промокод|донат)/i.test(s)) {
+    return true;
+  }
+  const urlCount = (s.match(/https?:\/\/\S+|t\.me\/\S+|@\w+/g) || []).length;
+  if (urlCount >= 2 && s.length < 180) return true;
+  return false;
+}
 
 function extractJsonArray(raw = "") {
   const clean = String(raw || "").replace(/```json|```/gi, "").trim();
@@ -152,6 +168,7 @@ async function fetchTelegram(cfg) {
   }
   return out;
 }
+
 async function callAiEditor(prompt) {
   try {
     const r = await fetchWithRetry(PROXY_URL, { method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(AI_TIMEOUT_MS), body: JSON.stringify({ prompt }) }, 2);
@@ -171,27 +188,42 @@ async function editWithGemini(candidates) {
     const batch = candidates.slice(i, i + BATCH_SIZE);
     const payload = batch.map((p) => ({ url: p.sourceUrl, source: p.source, cleanDraft: scrubAdNoise(p.rawDraft || p.text || p.title).slice(0, 700) }));
     const prompt = [
-      "Ты строгий редактор новостной ленты Brawl Stars. Отсей рекламу/донат/ботов (isAd=true), не-BS (isBS=false), мемы (isMeme=true).",
-      "Перепиши заново title и text на русском без хэштегов. Для TG: verdict=TRUE только при подтверждённом анонсе, иначе RUMOR; для мнений/тир-листов НЕ ставь FALSE.",
-      'Верни СТРОГО JSON-массив: [{"url":"...","isBS":true,"isAd":false,"isMeme":false,"tag":"UPDATE|BALANCE|ESPORTS|EVENT|MEDIA","verdict":"TRUE|FALSE|RUMOR","verdictReason":"...","title":"...","text":"..."}]',
+      "Ты жёсткий новостной фильтр для ленты Brawl Stars.",
+      "ПРОПУСКАЙ ТОЛЬКО реальные новости: обновления, балансные правки, анонсы, события, киберспорт, подтверждённые датамайны/сливы контента.",
+      "ОТКЛОНЯЙ (isNews=false): мемы, шутки, арты без инфоповода, тир-листы, опросы, вопросы игроков, поздравления, рекламу, донат, ботов, чаты, рефки, призывы подписаться/купить.",
+      "Напиши КОРОТКОЕ описание на русском (1–2 предложения, до 160 символов): только суть факта, без эмодзи, хэштегов, ссылок, @упоминаний и слов 'пост/канал/источник'.",
+      "Для TG: verdict=TRUE только при официальном подтверждении, иначе RUMOR.",
+      'Верни СТРОГО JSON-массив: [{"url":"...","isNews":true,"tag":"UPDATE|BALANCE|ESPORTS|EVENT|MEDIA","verdict":"TRUE|FALSE|RUMOR","verdictReason":"...","title":"...","text":"..."}]',
       "Данные: " + JSON.stringify(payload),
     ].join("\n");
     try {
       const arr = extractJsonArray(await callAiEditor(prompt));
-      if (!arr) { edited.push(...batch); continue; }
+      if (!arr) continue;
       const map = new Map(arr.map((x) => [x.url, x]));
       for (const orig of batch) {
-        if (/#meme\b/i.test(orig.rawDraft || "")) continue;
+        if (isJunkBeforeAi(orig.rawDraft || orig.text || orig.title)) continue;
         const v = map.get(orig.sourceUrl);
-        if (!v) { edited.push(orig); continue; }
-        if (v.isBS !== true || v.isAd === true || v.isMeme === true) continue;
+        if (!v || v.isNews !== true) continue;
         if (/\bhay\s*day\b/i.test(`${v.title || ""} ${v.text || ""} ${orig.title || ""}`) && !/brawl|бравл/i.test(`${v.title || ""} ${v.text || ""} ${orig.title || ""}`)) continue;
+
+        const cleanTitle = scrubAdNoise(String(v.title || "")).replace(/[#@]\S+/g, "").replace(/\s+/g, " ").trim().slice(0, 110);
+        const cleanText = scrubAdNoise(String(v.text || "")).replace(/[#@]\S+/g, "").replace(/\s+/g, " ").trim().slice(0, 180);
+        if (cleanTitle.length < 8 || cleanText.length < 15) continue;
+
         const tag = VALID_TAGS.has(v.tag) ? v.tag : orig.tag;
         let verdict = VALID_VERDICTS.has(v.verdict) ? v.verdict : orig.verdict;
-        if (orig.trustTier === "community" && tag === "MEDIA" && verdict === "FALSE") verdict = "RUMOR";
-        edited.push(guardVerdictConsistency({ ...orig, tag, verdict, verdictReason: String(v.verdictReason || orig.verdictReason).trim().slice(0, 180), title: String(v.title || orig.title).replace(/\s+/g, " ").trim().slice(0, 140), text: String(v.text || orig.text).replace(/\s+/g, " ").trim().slice(0, 320) }));
+        if (orig.trustTier === "community" && verdict === "TRUE") verdict = "RUMOR";
+
+        edited.push(guardVerdictConsistency({
+          ...orig,
+          tag,
+          verdict,
+          verdictReason: String(v.verdictReason || "Слив/новость сообщества (TG): требует проверки").trim().slice(0, 140),
+          title: cleanTitle,
+          text: cleanText,
+        }));
       }
-    } catch (e) { console.warn("[WARN] batch:", e.message); edited.push(...batch); }
+    } catch (e) { console.warn("[WARN] batch:", e.message); }
   }
   return edited;
 }
@@ -263,7 +295,7 @@ async function main() {
   for (const fn of [fetchSupercell, fetchPatchNotes]) { try { fetched.push(...(await fn())); } catch (e) { console.warn("[WARN] sc:", e.message); } }
   for (const tg of TG_SOURCES) { try { fetched.push(...(await fetchTelegram(tg))); } catch (e) { console.warn("[WARN]", tg.source, e.message); } }
 
-  const newCandidates = fetched.filter((i) => !prevByUrl.has(i.sourceUrl));
+  const newCandidates = fetched.filter((i) => !prevByUrl.has(i.sourceUrl) && !isJunkBeforeAi(i.rawDraft || i.text || i.title));
   const editedNew = newCandidates.length ? await editWithGemini(newCandidates) : [];
   const merged = new Map(prevItems.filter((i) => i && i.sourceUrl).map((i) => [i.sourceUrl, i]));
   for (const i of editedNew) if (i && i.sourceUrl) merged.set(i.sourceUrl, i);
