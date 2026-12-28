@@ -22,7 +22,7 @@ const YT_SOURCES = [
 ];
 const TG_SOURCES = [
   { slug: "Brawlstars", source: "tg:Brawlstars", defaultTag: "UPDATE" },
-  { slug: "BrawlStarsLives", source: "tg:BrawlStarsLives", defaultTag: "EVENT" },
+  { slug: "bsdatamines", source: "tg:bsdatamines", defaultTag: "EVENT" },
 ];
 const SUPERCELL_URL = "https://supercell.com/en/news/announcement/brawlstars/";
 const PATCH_NOTES_URL = process.env.ECHO_PATCH_NOTES_URL || "https://supercell.com/brawlstars/en/blog/game-updates/";
