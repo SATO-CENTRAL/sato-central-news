@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:10:48.240Z",
+  "updatedAt": "2026-12-28T16:20:17.218Z",
   "items": [
     {
       "id": "tg-brawlstarslives-8308",
@@ -324,7 +324,10 @@
       "thumbUrl": "https://cdn4.telesco.pe/file/QsKl6z2dlqCOwQuFlTjPOod1NNB_-vv0gLoN0YeLo9JOt2CKUKIK4raxvBKDzTcb_ZLL5cQC9c7qX6jElNlyOqxJd_vELJiFylSn97sLl6Dy_poiOMvsf5PEI5IkAj3ZVv2t9wsFufHcdhOZG8bolCGS9bacu27UG98lDhPqj9S9dzLOYLPRh_XHSYFLp7ZgDEn0KbsGh2lOtz9YTgjLh541AJC1vo5yc7qW_SMd3gZSaQFLIJhl0cWPlpzX2k0cs_KpbKOYgOBOgJv2SDep7DNppiDMuuIjMRvPwBD9ZQfWZBT6i-qK8SH4jTvXV77LmeY4vugqsz2wOzSpw5DYdQ.jpg",
       "source": "tg:BrawlStarsLives",
       "trustTier": "community",
-      "id": "echo-aHR0cHM6Ly90Lm"
+      "id": "echo-aHR0cHM6Ly90Lm",
+      "relatedSources": [
+        "tg:bsdatamines"
+      ]
     },
     {
       "tag": "EVENT",
@@ -364,6 +367,19 @@
       "verdictReason": "Пост не содержит конкретной информации, является коротким риторическим вопросом без смысловой нагрузки.",
       "title": "Вопрос к аудитории",
       "text": "Короткий опрос от автора канала, предлагающий подписчикам высказать мнение о сравнении игровых проектов."
+    },
+    {
+      "id": "tg-bsdatamines-8923",
+      "source": "tg:bsdatamines",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/bsdatamines/8923",
+      "publishedAt": "2026-12-27T14:07:37+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/V0vCniJr54mwqJyMq7lHueyfWUakDYaG-RIrmvv3yye_77AGrhA6Tf3g-4b4QQJG7v25zhNeNc8Al6fF2deWWSTvPVRvAi2h4ZYOCfM0mmyL5biZgwfraDuOQk2l2RDuvvS-oY32WhjaG-6hUgNvLVNsGW8W7CiEsacqYK-4ynCAewr6AcJq5KEKLonPvZ2cz0vUf586lI03bFt0F7uZ4SqS8DnBeIxRLbIz9mdlLUBJYKCO4JvD9GyrmZBxSuhdfIGyTsqPxA6USDACZIn868hdGDx3_GptBqO_iCQNsypwi0Y1MK7GdwKF-ROAbEjSxouK9embczF6jrMLWxdeog.jpg",
+      "tag": "BALANCE",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Изменения баланса",
+      "text": "В видео разработчиков заметили предстоящие изменения баланса для нового обновления игры."
     },
     {
       "tag": "EVENT",
@@ -431,6 +447,32 @@
       "id": "echo-aHR0cHM6Ly9zdX"
     },
     {
+      "id": "tg-bsdatamines-8922",
+      "source": "tg:bsdatamines",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/bsdatamines/8922",
+      "publishedAt": "2026-12-27T13:14:40+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/TshyVD57do9NX88NN51nCnmmE-_E8JhyDmAtJLnu3G_pTA4BEHIgf0lyn00YlgNi91t53FxDVu9JHW70stcj05_0uix67iatHMwTBG4Xm_OVGHV2FGYPX6XloXJdhLaGN4YoxPOL0qXWTIHs68pIzlv4CNmBDprp7us4KXWEuus7Pb5DHuTJu8OdhOUgfe4J4ahfvVmUVVDM83TGg83aZ1tvLKJkofsC6lulx0Ekg1M76IohSdQHq116p_3q-3Lxv73sRuUp39ki3Q29f6WM1MQds5reGHca_LkXcTI0A0kCLF-2_nyRWkO5M5RLWMQRdal4OEqlwCH9Mq_b_0VBzw.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Награды в китайской версии",
+      "text": "В китайском клиенте Brawl Stars вместо бесплатного пропуска игроки получили косметические предметы."
+    },
+    {
+      "id": "tg-bsdatamines-8918",
+      "source": "tg:bsdatamines",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/bsdatamines/8918",
+      "publishedAt": "2026-12-27T08:01:55+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/vqvll6D4Y7g8fGDiZ1GbEOrJ02QkzJEIo6K4_NYjVGEvCtjRAKGu8xQnI3h2e4yQqhpcNKMaDTiPJNLeMDxHDZTHR1CzFXzqeKbSRw46lDasF55-F-a8ADgXmcmX-TO9C8q1hGSqdq0_Qaa5I_HzPwsBcnykFxmz1G2S0kq-G2G1EKTNTi0GkXWJTiKgED5FkXsQwbnvYKahc7nTutr2zxbPmEAv8m4Ti-7-u1dRRbyDRECGbAe5gQrYz1nGpQVWdrPrqFkj2xTBDBFi1IsfQ-I04IlxwYhGl6EFOdxtEf6R-DwRozNtya7lrcGJ82hXEFTTVPYgjltiU5d_K1Wyyw.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Раздача Brawl Pass",
+      "text": "Разработчики начали волнами выдавать бесплатный Brawl Pass и компенсации игрокам."
+    },
+    {
       "id": "tg-brawlstarslives-8300",
       "source": "tg:BrawlStarsLives",
       "trustTier": "community",
@@ -442,6 +484,19 @@
       "verdictReason": "Субъективное мнение автора о сравнении наград в играх Supercell, не является новостью или анонсом.",
       "title": "Сравнение наград в играх Supercell",
       "text": "Автор поста рассуждает о том, что внутриигровые подарки в Clash of Clans выглядят привлекательнее, чем аналогичные предложения в Brawl Stars, Clash Royale и Hay Day."
+    },
+    {
+      "id": "tg-bsdatamines-8914",
+      "source": "tg:bsdatamines",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/bsdatamines/8914",
+      "publishedAt": "2026-12-27T05:45:14+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/Hb9SpDY6kq_N6WOi9I0DFWmxAPrB4QmHsSeFTRqV84EVsNcnYHtEQCOkYE_9Gk6irub_H46MINmeP1hBw1OoGeN_Fs8oqxfNu3lU8bNxMEBiFimw1ijRpl_wMYEVipQ1uMeyx4QEBmXX6UUWCsaA7FsKxYm5Rf4AUBfXwGyyP6s7p4i_8XIy2hjQUVTRfNcGuVy5vc6l2hMzwox0LiK4CJFdDbJWkB2ki920XOhS-Gny0SFkig1qB-5bmLsP49pRmujMgwpIWLF8ASiZnC-dOXyYMlAhrHKgRlzyY048h8rYfQ6s5znDFGEpZM08hq9OYU7W2WZ_kiMsLCvUeGZlww.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Событие BPAssemble",
+      "text": "В игре стартовало глобальное событие с квестом на бесплатный Brawl Pass+ за победы в режимах."
     },
     {
       "id": "tg-brawlstars-2314",
@@ -598,58 +653,6 @@
       "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
       "title": "Последний день адвент-календаря",
       "text": "В игре доступен последний день адвент-календаря с бесплатным скином Праздничная Пэм за просмотр анимации."
-    },
-    {
-      "tag": "MEDIA",
-      "verdict": "RUMOR",
-      "verdictReason": "Официальное праздничное анимационное видео.",
-      "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
-      "text": "Новый анимационный ролик, посвященный празднованию Brawlidays.",
-      "sourceUrl": "https://www.youtube.com/watch?v=OrifKP5qt3c",
-      "publishedAt": "2026-12-24T07:59:23+00:00",
-      "thumbUrl": "https://i.ytimg.com/vi/OrifKP5qt3c/hqdefault.jpg",
-      "source": "youtube:@BrawlStars",
-      "trustTier": "official",
-      "id": "echo-aHR0cHM6Ly93d3"
-    },
-    {
-      "id": "yt-esports-mdrV3nMZga8",
-      "source": "youtube:@BrawlStarsEsports",
-      "sourceUrl": "https://www.youtube.com/watch?v=mdrV3nMZga8",
-      "publishedAt": "2026-12-23T12:39:53+00:00",
-      "thumbUrl": "https://i2.ytimg.com/vi/mdrV3nMZga8/hqdefault.jpg",
-      "tag": "MEDIA",
-      "verdict": "RUMOR",
-      "verdictReason": "Развлекательный контент с участниками турнира.",
-      "title": "NAVI пробуют японские сладости",
-      "text": "Игроки команды NAVI оценивают необычные японские закуски во втором эпизоде шоу Snack Wars.",
-      "trustTier": "official"
-    },
-    {
-      "id": "yt-esports-6Vv8DU6vJDQ",
-      "source": "youtube:@BrawlStarsEsports",
-      "sourceUrl": "https://www.youtube.com/watch?v=6Vv8DU6vJDQ",
-      "publishedAt": "2026-12-22T12:56:49+00:00",
-      "thumbUrl": "https://i3.ytimg.com/vi/6Vv8DU6vJDQ/hqdefault.jpg",
-      "tag": "MEDIA",
-      "verdict": "RUMOR",
-      "verdictReason": "Развлекательный контент с участниками турнира.",
-      "title": "Про-игроки дегустируют японские сладости",
-      "text": "Участники World Finals пробуют традиционные японские угощения в первом выпуске шоу Snack Wars.",
-      "trustTier": "official"
-    },
-    {
-      "tag": "MEDIA",
-      "verdict": "TRUE",
-      "verdictReason": "Официальный анимационный контент от студии.",
-      "title": "We Want a Real Brawlidays! (Brawl Stars Animation)",
-      "text": "Развлекательное видео в формате анимации, выпущенное на официальном канале.",
-      "sourceUrl": "https://www.youtube.com/watch?v=IsNhyJhiVQw",
-      "publishedAt": "2026-12-22T08:00:37+00:00",
-      "thumbUrl": "https://i.ytimg.com/vi/IsNhyJhiVQw/hqdefault.jpg",
-      "source": "youtube:@BrawlStars",
-      "trustTier": "official",
-      "id": "echo-aHR0cHM6Ly93d3"
     }
   ]
 }
