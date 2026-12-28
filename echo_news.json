@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-28T12:46:09.217Z",
+  "updatedAt": "2026-12-28T15:41:48.343Z",
   "items": [
+    {
+      "id": "tg-brawlstarslives-8308",
+      "source": "tg:BrawlStarsLives",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/BrawlStarsLives/8308",
+      "publishedAt": "2026-12-28T13:19:13+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/MKkYuBmmoALLbANiSHsOsJPR10Q2pKO3lUXvvP5D8vTbisZS-nmSTq7bwxkPty5a3S6EUCYK63xKnS4Vp1A6EXtQg46qXDgmM8fm9PkjoLbDV1y-DuXboG1r7Fg5hkajSodJ6tQQyRrUkFk3Arxa5TiBdygEv4MbvIKhFU-5UX7ATMy6NNT6cHwTU28xxvNGUaW88xIermQ3qjKzBFWjsboYAlZkUAaYtnzWpOxHb2vbZM5aViOZw4OkkSd4zpJfECKOTmuVG9ORSEY4zQfW5jH232CjfIQf4t9VYB2vwBP6HAD7o_4PAjxF5__hIsAOSOUhPoN6SXIPxF-mDgfjwg.jpg",
+      "tag": "MEDIA",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Киту исполнилось три года",
+      "text": "С момента релиза бойца прошло ровно три года. За это время разработчики добавили в игру 15 скинов и выпустили 25 изменений баланса для персонажа."
+    },
+    {
+      "id": "yt-esports-ePab3GENezU",
+      "source": "youtube:@BrawlStarsEsports",
+      "trustTier": "official",
+      "sourceUrl": "https://www.youtube.com/watch?v=ePab3GENezU",
+      "publishedAt": "2026-12-28T12:54:35+00:00",
+      "thumbUrl": "https://i2.ytimg.com/vi/ePab3GENezU/hqdefault.jpg",
+      "tag": "ESPORTS",
+      "verdict": "TRUE",
+      "verdictReason": "Официальный канал @BrawlStarsEsports",
+      "title": "Real Brawl Esports fans knew who it was after the first slice 💀#BSWF26 #brawlstars #bswf26",
+      "text": "Real Brawl Esports fans knew who it was after the first slice 💀#BSWF26 #brawlstars #bswf26"
+    },
     {
       "id": "sc-aHR0cHM6Ly9z",
       "source": "supercell:brawlstars-news",
@@ -624,32 +650,6 @@
       "verdictReason": "Официальный анонс финальной недели календаря Brawlidays.",
       "title": "Финал календаря Brawlidays",
       "text": "Наступила последняя неделя праздничного календаря Brawlidays. Забирайте свои награды!"
-    },
-    {
-      "tag": "EVENT",
-      "verdict": "RUMOR",
-      "verdictReason": "Подтверждение финальной недели календаря наград.",
-      "title": "Last week of #brawlidays Calendar 🎄✨",
-      "text": "Напоминание о завершающей неделе праздничного календаря наград в игре.",
-      "sourceUrl": "https://www.youtube.com/shorts/SUfhuxz2PLo",
-      "publishedAt": "2026-12-17T08:32:25+00:00",
-      "thumbUrl": "https://i.ytimg.com/vi/SUfhuxz2PLo/hqdefault.jpg",
-      "source": "youtube:@BrawlStars",
-      "trustTier": "official",
-      "id": "echo-aHR0cHM6Ly93d3"
-    },
-    {
-      "tag": "UPDATE",
-      "verdict": "RUMOR",
-      "verdictReason": "Выход нового контента в игру.",
-      "title": "Новый скин: Gingerbread Starr Nova",
-      "text": "Внутриигровой магазин пополнился новым легендарным скином из серии Brawlidays.",
-      "sourceUrl": "https://t.me/s/brawlstars/2308",
-      "publishedAt": "2026-12-15T18:01:35+00:00",
-      "thumbUrl": "//telegram.org/img/emoji/40/E29AA1.png",
-      "source": "tg:Brawlstars",
-      "trustTier": "community",
-      "id": "echo-aHR0cHM6Ly90Lm"
     }
   ]
 }
