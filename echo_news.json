@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-27T16:05:28.801Z",
+  "updatedAt": "2026-12-28T09:40:21.049Z",
   "items": [
+    {
+      "id": "sc-aHR0cHM6Ly9z",
+      "source": "supercell:brawlstars-news",
+      "trustTier": "official",
+      "sourceUrl": "https://supercell.com/en/news/announcement/hayday/",
+      "publishedAt": "2026-12-28T09:39:52.418Z",
+      "thumbUrl": "https://supercell.com/_next/static/media/og_default.397a54a5.jpg",
+      "tag": "UPDATE",
+      "verdict": "TRUE",
+      "verdictReason": "Официальная публикация Supercell",
+      "title": "Hay Day Announcements × Supercell",
+      "text": "Hay Day Announcements archive"
+    },
+    {
+      "id": "tg-brawlstarslives-8306",
+      "source": "tg:BrawlStarsLives",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/BrawlStarsLives/8306",
+      "publishedAt": "2026-12-28T08:40:11+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/vhbkxAHjEEdoLx1zNFOQMO8ohwDusfQ4eynzfbvWNwLw5EV1Gj7Tm_nYLafcQgF6J3P9Jp6koMh6f5BJmOWaIjhjr7fg10_qBUmEcqA60fJHY24ZcMDSZ4FcvtKC21bQ3UZod2UItWAO-mG1-x7nMjts8sefS7M4kKJjbwyvivayje5ZCCGs95UUPCia6k6D-A87YBvv7rL0T6sUSmAAeuqNTXiq_252dLLbiOCV0IOjcjUQz9A1nZhxjq3TKcboIAGykrDeOjttKGrO7qC_yL_BHOMOrwWWgOh6BO0b6SmZd3LgmOpjdnsumm4sad7UT9R2PoI3nQHrnGPPEJErRw",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:BrawlStarsLives",
+      "title": "⚡️ Поздравление от FUT Esports Старр Нова и FUT Esports желают всем игрокам счастливого 2027-го. ⭐️ Пусть этот мем так и",
+      "text": "⚡️ Поздравление от FUT Esports Старр Нова и FUT Esports желают всем игрокам счастливого 2027-го. ⭐️ Пусть этот мем так и остался в прошлом году."
+    },
+    {
+      "id": "tg-brawlstarslives-8305",
+      "source": "tg:BrawlStarsLives",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/BrawlStarsLives/8305",
+      "publishedAt": "2026-12-28T06:22:07+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/bi7jQVNTjMYDvZqffA24mbap2gEgA6eq-rGqtevO4u1og4xPZ0YB08rUWL99PRKfIyYl_-AZcUSDMwKLTHzeISAaAIoQU0IZM4GSV_DJQJauKxs6RUW54dRujDjO5zVDMEPk574p41BdD09ibSE5wE0_WmX5TRn3hvYjwV7yc_wC8kERapBZLQM0ccVCxm-PkIjvygSq4gk9_hrILMmU3mfECX7WYNpQFsVvdf9OmB9dpkt6Svsksc_G2BAXDnYIqZnoRSf0c2M00YTVnR4cFwcmQpTGOLBfnnfK0FCSIeHiP2MVy1GTYwm6LIeuxlKS89piaosKfeUZiT3d7Hliaw.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:BrawlStarsLives",
+      "title": "⚡️ Немного баланса В свежем ролике от суперов игроки выловили такие правки. ⭐️ Мэг снова трогают, а Ева получает жирный ",
+      "text": "⚡️ Немного баланса В свежем ролике от суперов игроки выловили такие правки. ⭐️ Мэг снова трогают, а Ева получает жирный бафф по хп."
+    },
+    {
+      "id": "tg-brawlstarslives-8304",
+      "source": "tg:BrawlStarsLives",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/BrawlStarsLives/8304",
+      "publishedAt": "2026-12-27T18:50:11+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/gXJP0L93H5UvXS783Dpd8ohbU2afFy-zEeeJuUKYodg8fBOoMRxqyR_T_VQWZ1WphRUumU474hnG1usOQ-34oYxSPfQkMoNhbfse9qAI2AjMAqTq-vBl3yf3vyIKT7vJCTGEwKvI0rzzAigf2CAZCc-Q3_ZQ8NFYEmsnrVSY_f-RQAk47joowzN7y3cZAUAyEdeUfDIL6rhoyppuSyEzGVD860L0BzVYe5kmzOCEKwtH7aTqXK39AkY37IaXZyJeexabfV2BJucimXhaZCrv22nDNFZ_1_cdiaPSN0YEgOS-8zdjSKHaF_2_nT1hmitkXnm7-qBKuQdrX3BHqIAS-g.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:BrawlStarsLives",
+      "title": "⚡️ Brawl Stars набрал миллиард Видео Мистера Биста «Игра кальмара в реальной жизни» набрала миллиард просмотров. Спонсор",
+      "text": "⚡️ Brawl Stars набрал миллиард Видео Мистера Биста «Игра кальмара в реальной жизни» набрала миллиард просмотров. Спонсором того видео был Brawl Stars, в честь этого игрокам тогда раздали 456 монет."
+    },
+    {
+      "id": "tg-brawlstarslives-8303",
+      "source": "tg:BrawlStarsLives",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/BrawlStarsLives/8303",
+      "publishedAt": "2026-12-27T16:44:07+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/mmxArKNj5_MASpjKy2ZqCXFo3-egc4U1KnH3b0CS7G5CGfYaEq_5yLR30XaITcINYBTmzwHgQ1RZShAVHQDu2P07TgRKfvFPhxFBmGpvbjCMa3Vhcd56otO-ZJEROgHkW-IPw2OUYOQeBt2cg5qafPt9kHR7i9ciuM5N2n91CBgv9ir1MjBqHT3T-QuUZGgGclhpsSO7Ndx37mIjOHS3DIATDB5sPqfaBCqLXlOTZkvSlDEemRKq6XumbgG2p7DlucTBpIzNEW4yZowQImUFAS1w97IYaG4TbOAKxZI8OTVobNM7B-VS4oS69XBPSI-8UKfcuZzqMbM1LNfiNjFPwQ.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Публикация tg:BrawlStarsLives",
+      "title": "⚡️ Доктор Сириус Дум На одном из фестивалей игрок сделал костюм Сириуса в стиле Доктора Дума. ⭐️ Анонс нынешнего события",
+      "text": "⚡️ Доктор Сириус Дум На одном из фестивалей игрок сделал костюм Сириуса в стиле Доктора Дума. ⭐️ Анонс нынешнего события был сделан в стиле Doomsday, однако это простая отсылка, коллабы не ожидается."
+    },
     {
       "id": "sc-patch-aHR0cHM6Ly9z",
       "source": "supercell:patch-notes",
@@ -314,6 +379,19 @@
       "text": "😱 Insane Max 1v3 in Brawl Stars 🔥 🎥 Credit: @itsjustolafbs – https://www.tiktok.com/@itsjustolafbs"
     },
     {
+      "id": "yt-esports-GHncNYxJMjo",
+      "source": "youtube:@BrawlStarsEsports",
+      "trustTier": "official",
+      "sourceUrl": "https://www.youtube.com/watch?v=GHncNYxJMjo",
+      "publishedAt": "2026-12-26T13:05:16+00:00",
+      "thumbUrl": "https://i4.ytimg.com/vi/GHncNYxJMjo/hqdefault.jpg",
+      "tag": "ESPORTS",
+      "verdict": "TRUE",
+      "verdictReason": "Официальный канал @BrawlStarsEsports",
+      "title": "Running Brawl Esports on TikTok be like... #brawlstars #brawlesports #meme",
+      "text": "Running Brawl Esports on TikTok be like... #brawlstars #brawlesports #meme"
+    },
+    {
       "tag": "EVENT",
       "verdict": "TRUE",
       "verdictReason": "Официальный розыгрыш Brawl Pass Plus от Supercell.",
@@ -572,71 +650,6 @@
       "source": "tg:Brawlstars",
       "trustTier": "community",
       "id": "echo-aHR0cHM6Ly90Lm"
-    },
-    {
-      "tag": "MEDIA",
-      "verdict": "RUMOR",
-      "verdictReason": "Официальная анимационная короткометражка.",
-      "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
-      "text": "Анимационное видео, раскрывающее сюжетную историю персонажей Руби и Рея.",
-      "sourceUrl": "https://www.youtube.com/watch?v=BQmJMrhHOK0",
-      "publishedAt": "2026-12-12T08:00:00+00:00",
-      "thumbUrl": "https://i.ytimg.com/vi/BQmJMrhHOK0/hqdefault.jpg",
-      "source": "youtube:@BrawlStars",
-      "trustTier": "official",
-      "id": "echo-aHR0cHM6Ly93d3"
-    },
-    {
-      "id": "yt-esports-FBL5zHVYC1I",
-      "source": "youtube:@BrawlStarsEsports",
-      "sourceUrl": "https://www.youtube.com/watch?v=FBL5zHVYC1I",
-      "publishedAt": "2026-12-11T14:30:33+00:00",
-      "thumbUrl": "https://i3.ytimg.com/vi/FBL5zHVYC1I/hqdefault.jpg",
-      "tag": "ESPORTS",
-      "verdict": "RUMOR",
-      "verdictReason": "Хайлайты с турнира.",
-      "title": "Лучшие выходы команд на арену",
-      "text": "Подборка самых эффектных появлений финалистов на сцене главного турнира года.",
-      "trustTier": "official"
-    },
-    {
-      "tag": "MEDIA",
-      "verdict": "TRUE",
-      "verdictReason": "Официальное упоминание участия в сериале Secret Level.",
-      "title": "Brawl Stars on Secret Level (Season 2)",
-      "text": "Анонс появления вселенной Brawl Stars во втором сезоне сериала Secret Level.",
-      "sourceUrl": "https://www.youtube.com/watch?v=gGDDQ__OscM",
-      "publishedAt": "2026-12-11T06:00:42+00:00",
-      "thumbUrl": "https://i.ytimg.com/vi/gGDDQ__OscM/hqdefault.jpg",
-      "source": "youtube:@BrawlStars",
-      "trustTier": "official",
-      "id": "echo-aHR0cHM6Ly93d3"
-    },
-    {
-      "id": "tg-brawlstars-2304",
-      "source": "tg:Brawlstars",
-      "trustTier": "community",
-      "sourceUrl": "https://t.me/s/brawlstars/2304",
-      "publishedAt": "2026-12-10T18:04:10+00:00",
-      "thumbUrl": "",
-      "tag": "UPDATE",
-      "verdict": "RUMOR",
-      "verdictReason": "Публикация tg:Brawlstars",
-      "title": "😂 Brawl Stars logic, explained in 20 seconds 🎥 Credit: @itsjustolafbs – https://www.tiktok.com/@itsjustolafbs",
-      "text": "😂 Brawl Stars logic, explained in 20 seconds 🎥 Credit: @itsjustolafbs – https://www.tiktok.com/@itsjustolafbs"
-    },
-    {
-      "id": "yt-esports-3Nyu9n_LuWY",
-      "source": "youtube:@BrawlStarsEsports",
-      "trustTier": "official",
-      "sourceUrl": "https://www.youtube.com/watch?v=3Nyu9n_LuWY",
-      "publishedAt": "2026-12-10T12:53:05+00:00",
-      "thumbUrl": "https://i4.ytimg.com/vi/3Nyu9n_LuWY/hqdefault.jpg",
-      "tag": "ESPORTS",
-      "verdict": "TRUE",
-      "verdictReason": "Официальный контент по киберспортивной дисциплине.",
-      "title": "Эмоции чемпионов мира: переговоры NAVI",
-      "text": "Уникальный взгляд на командную работу и переговоры состава NAVI во время их триумфа на чемпионате мира."
     }
   ]
 }
