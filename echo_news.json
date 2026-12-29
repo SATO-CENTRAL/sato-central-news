@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:05:12.986Z",
+  "updatedAt": "2026-12-29T04:56:12.694Z",
   "items": [
     {
       "id": "tg-brawlstarslives-8308",
@@ -564,6 +564,19 @@
       "text": "⚡️ Забираем бесплатный пин По данной ссылке вы можете забрать бесплатный значок в Brawl Stars. Делимся с друзьями."
     },
     {
+      "id": "tg-bsdatamines-8909",
+      "source": "tg:bsdatamines",
+      "trustTier": "community",
+      "sourceUrl": "https://t.me/s/bsdatamines/8909",
+      "publishedAt": "2026-12-25T10:06:55+00:00",
+      "thumbUrl": "https://cdn4.telesco.pe/file/ZVC_jBRWzB0XD65qaPqg4dMfTDnYMGKvTNnvOc__Kyla1Scix46bSbcA7JtFM-PELos_ew5v0A_9ejgzGLyhS1BplK_wE0U22-mdQj5_bHZ_i8zh3jbAUkT66HIC0UuwxzzhYQS855TjjK7-gnJ2BT91lv0Ko4_Kh-G0LpluKlqb_owZDS28AtvSB5vSLZxBVGVtBtiFmavsdQBk6heUOrK8rOS6WnQpQztC__yORyWoyygzNgSexR4MZu9gtYz_OQiG9Ta_vdYB_SKlhgshCNPQ1ewUiSdHrzwRsYiSjBlakgz8kXQs4GPrmsScgtmWp9ZUunRyjXTQoips0T_rew.jpg",
+      "tag": "EVENT",
+      "verdict": "RUMOR",
+      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
+      "title": "Бесплатный пин по секретному коду",
+      "text": "Игроки расшифровали секретный пазл от разработчиков и получили возможность забрать бесплатный внутриигровой пин."
+    },
+    {
       "id": "tg-brawlstarslives-8287",
       "source": "tg:BrawlStarsLives",
       "trustTier": "community",
@@ -640,19 +653,6 @@
       "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
       "title": "Ивент с Сириусом",
       "text": "В клиенте игры появился таймер и значок Сириуса с отсылкой на скорое возвращение Brawlidays."
-    },
-    {
-      "id": "tg-bsdatamines-8901",
-      "source": "tg:bsdatamines",
-      "trustTier": "community",
-      "sourceUrl": "https://t.me/s/bsdatamines/8901",
-      "publishedAt": "2026-12-24T08:04:33+00:00",
-      "thumbUrl": "https://cdn4.telesco.pe/file/jz5N8rPLsm6HoMNl7ORUjjcuqf5_QvLc7xMwxGX9NPknRGuw-wo1HBvwgIlCuAdbCJ0r9OkTuhw8b_8yXadUUtlpo2r3bJYF_m-01JGtcFQjHt3sLNGD7JvoV5etfUGRaIx4pTsWYU5Mauqq5_8rWU-3aVi2Xe5W6kDVhYdpO7o_HAehDF2Hq_geTv1XKIvZRureMyMtNDykfTDpkEx0JcJ0praf1nJH37lfd4J4WctsPJGXf-ZVCi2tYE80HJI2XdLqzfTbf0eRWiP3w_kpWyw-xVQl70PO14epRSxw0HRkDWtzsZYS3H6TUc_x4wR15n6ID4-x3GII-33yrq9CQw",
-      "tag": "EVENT",
-      "verdict": "RUMOR",
-      "verdictReason": "Источник сообщества (TG): требует официального подтверждения",
-      "title": "Последний день адвент-календаря",
-      "text": "В игре доступен последний день адвент-календаря с бесплатным скином Праздничная Пэм за просмотр анимации."
     }
   ]
 }
