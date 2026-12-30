@@ -1,14 +1,14 @@
 {
   "source": "Brawl Stars",
-  "updatedAt": "2026-12-29T21:32:08.017Z",
+  "updatedAt": "2026-12-30T03:45:16.231Z",
   "count": 34,
   "items": [
     {
       "id": "tg-bravl_nuls_skachat-3c9c3532c7d9cde8",
       "source": "tg:bravl_nuls_skachat",
-      "tag": "COMMUNITY",
+      "tag": "EVENT",
       "verdict": "UNVERIFIED",
-      "title": "😄 Новый опрос от разработчиков",
+      "title": "Новый опрос от разработчиков",
       "text": "Некоторые игроки стали получать опрос от разработчиков, за прохождение которого можно получить Приз Старр. Компания хочет узнать, в какие игры вы играли в последнее время.",
       "url": "https://t.me/bravl_nuls_skachat/880727",
       "sourceUrl": "https://t.me/bravl_nuls_skachat/880727",
@@ -19,8 +19,8 @@
     {
       "id": "tg-bravl_nuls_skachat-0845b687160e2d39",
       "source": "tg:bravl_nuls_skachat",
-      "tag": "UPDATE",
-      "verdict": "UNVERIFIED",
+      "tag": "COMMUNITY",
+      "verdict": "CONFIRMED",
       "title": "Новый арт от разработчиков",
       "text": "Новый арт от разработчиков Brawl Stars.",
       "url": "https://t.me/bravl_nuls_skachat/880723",
@@ -34,7 +34,7 @@
       "source": "tg:bravl_nuls_skachat",
       "tag": "UPDATE",
       "verdict": "UNVERIFIED",
-      "title": "Ёлка от корейских разрабов",
+      "title": "Ёлка от корейских разработчиков",
       "text": "Корейский Brawl Stars представил новогоднюю ёлку для мейнеров Эдгара.",
       "url": "https://t.me/bravl_nuls_skachat/880722",
       "sourceUrl": "https://t.me/bravl_nuls_skachat/880722",
@@ -59,7 +59,7 @@
       "id": "tg-bravl_nuls_skachat-ce1b6aabf3f62740",
       "source": "tg:bravl_nuls_skachat",
       "tag": "UPDATE",
-      "verdict": "CONFIRMED",
+      "verdict": "UNVERIFIED",
       "title": "Общие итоги по Brawl Stars",
       "text": "CLB прошлись по основным моментам, которые произошли в этом году в Brawl Stars: 13 бравлеров, 186 скинов, 11 ивентов, 505 изменений баланса, 81 бафф и другое. В конце нам подогнали бесплатный Brawl Pass.",
       "url": "https://t.me/bravl_nuls_skachat/880720",
@@ -84,7 +84,7 @@
     {
       "id": "tg-bravl_nuls_skachat-64b23b4ca20ca9d0",
       "source": "tg:bravl_nuls_skachat",
-      "tag": "COMMUNITY",
+      "tag": "UPDATE",
       "verdict": "UNVERIFIED",
       "title": "День рождения Кита",
       "text": "Сегодня Кит празднует свой день рождения, он вышел три года назад. За это время он получил 15 скинов и 25 изменений баланса.",
@@ -155,8 +155,8 @@
       "text": "😄 Пятая цель достигнута Игроки быстро добили цель в Ограблении, осталось всего три режима. Уже завтра утром все цели будут достигнуты, а в 11:00 по мск мы получим бесплатный Brawl Pass Plus или компенсацию. 🌟 Brawl Stars",
       "url": "https://t.me/bravl_nuls_skachat/880711",
       "sourceUrl": "https://t.me/bravl_nuls_skachat/880711",
-      "image": "",
-      "thumbUrl": "",
+      "image": "https://cdn4.telesco.pe/file/q5vkQjDTsQJO1hYAIqe3y6QGv5SahyZSBWOrd25kCkrH7T2TUZTPutHRYsvdvkIaLOcjbeAWgaISQ98zOCNYyiaaSBaWluRQ1ws9qy7H8s_gp_7bmOGszWySDJL25_lo5jKpd-XTb2EFEkgbdapomrnRuPAexE98anqDh6k7XSTD1L90uGsM0Ku8AzTKHkDYzr3LugR22DeJFcJKQ30YPS2bdsTWZFppp_MpGrSZzPwZJ54_dtt7tmH6FlcpzsekiLZy7Ygh6T95MvWLrM3_0OXE5PadLTvYxU_RNWIM-CwjURu0xXI9_nirWM9DLkpgWff70VC4GD8ot4HHWx1iag.jpg",
+      "thumbUrl": "https://cdn4.telesco.pe/file/q5vkQjDTsQJO1hYAIqe3y6QGv5SahyZSBWOrd25kCkrH7T2TUZTPutHRYsvdvkIaLOcjbeAWgaISQ98zOCNYyiaaSBaWluRQ1ws9qy7H8s_gp_7bmOGszWySDJL25_lo5jKpd-XTb2EFEkgbdapomrnRuPAexE98anqDh6k7XSTD1L90uGsM0Ku8AzTKHkDYzr3LugR22DeJFcJKQ30YPS2bdsTWZFppp_MpGrSZzPwZJ54_dtt7tmH6FlcpzsekiLZy7Ygh6T95MvWLrM3_0OXE5PadLTvYxU_RNWIM-CwjURu0xXI9_nirWM9DLkpgWff70VC4GD8ot4HHWx1iag.jpg",
       "publishedAt": "2026-12-26T20:49:21.000Z"
     },
     {
