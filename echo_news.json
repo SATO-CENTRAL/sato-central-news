@@ -1,8 +1,21 @@
 {
   "source": "Brawl Stars",
-  "updatedAt": "2026-12-31T18:37:29.335Z",
+  "updatedAt": "2027-01-01T00:40:47.064Z",
   "count": 44,
   "items": [
+    {
+      "id": "tg-bravl_nuls_skachat-5cafae8105705707",
+      "source": "tg:bravl_nuls_skachat",
+      "tag": "UPDATE",
+      "verdict": "UNVERIFIED",
+      "title": "Дата начала Game Show IShowSpeed",
+      "text": "Под анонсом ивента написали, что активность с Game Show начнется 4 января. В Brawl Talk нам расскажут больше.",
+      "url": "https://t.me/bravl_nuls_skachat/880736",
+      "sourceUrl": "https://t.me/bravl_nuls_skachat/880736",
+      "image": "https://cdn4.telesco.pe/file/AeI0k8LpnKxQWaiQUK6FS68dYqGL60NS6TqC84Ic_rYmcf_bhIZjX3mdEyBsJ_d6HJ6Rt85G7ubDMCWsShwLh52N2zNLkz_n7milqH3Bs1C0jOLvYZfjn78NFDo_iIlpN4zWsquC2uyJmOFlcY_F424y3Y5XMqbVkex0VQ71JrcZ45g9_q6oIZThBVW5lc7FBCE_KlzwJstGrk250LvAZPVK3ayxBlvi1FpV19CJ3cLjADKXN9l7Fupgn8hlEDdLb7uKYFb8RSIyKaWXANbw4C-LvpQ0pKoNcaDcjIxY6-PcZxg0Tk68-osvxjJ8UxRzdB-F5HvpSKQLyJxDL0Eb6Q.jpg",
+      "thumbUrl": "https://cdn4.telesco.pe/file/AeI0k8LpnKxQWaiQUK6FS68dYqGL60NS6TqC84Ic_rYmcf_bhIZjX3mdEyBsJ_d6HJ6Rt85G7ubDMCWsShwLh52N2zNLkz_n7milqH3Bs1C0jOLvYZfjn78NFDo_iIlpN4zWsquC2uyJmOFlcY_F424y3Y5XMqbVkex0VQ71JrcZ45g9_q6oIZThBVW5lc7FBCE_KlzwJstGrk250LvAZPVK3ayxBlvi1FpV19CJ3cLjADKXN9l7Fupgn8hlEDdLb7uKYFb8RSIyKaWXANbw4C-LvpQ0pKoNcaDcjIxY6-PcZxg0Tk68-osvxjJ8UxRzdB-F5HvpSKQLyJxDL0Eb6Q.jpg",
+      "publishedAt": "2026-12-31T19:17:48.000Z"
+    },
     {
       "id": "tg-bravl_nuls_skachat-7e8d8f10a12cef11",
       "source": "tg:bravl_nuls_skachat",
@@ -90,8 +103,8 @@
       "text": "Некоторые игроки стали получать опрос от разработчиков, за прохождение которого можно получить Приз Старр. Компания хочет узнать, в какие игры вы играли в последнее время.",
       "url": "https://t.me/bravl_nuls_skachat/880727",
       "sourceUrl": "https://t.me/bravl_nuls_skachat/880727",
-      "image": "https://cdn4.telesco.pe/file/Zie7KdoDaZfBmT2dPtOSnI5WmcNLAbpdeIFrN3x8J0bPF4sgA2Lol88SOnA3m5_X96taa8Zca5lGyHmwtS04Qqfeu6VVgIYpKWKuF9ggZXhbF4_c9VWDRjZ8hFVCaoOK5cJSN9sb6ahwSkWvodyLW4I5iJDq2Qn3L5Ciqbjb847RlRNamLVwxOvYDePcYtrTEdrP_YsIoreFZeFor47TSd6oZK6IgV5Dcaj3DPb88ylYg5iF_kpeSUk7XDe9myzV2QfIjzY6_ibcSz2aiEGettJ-rjYowUhLh-JNZEjX4-9Fq6UvmOv6hU4x7GuLWywN8aW_xSYWtGRXjOwHvr7DhQ.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/Zie7KdoDaZfBmT2dPtOSnI5WmcNLAbpdeIFrN3x8J0bPF4sgA2Lol88SOnA3m5_X96taa8Zca5lGyHmwtS04Qqfeu6VVgIYpKWKuF9ggZXhbF4_c9VWDRjZ8hFVCaoOK5cJSN9sb6ahwSkWvodyLW4I5iJDq2Qn3L5Ciqbjb847RlRNamLVwxOvYDePcYtrTEdrP_YsIoreFZeFor47TSd6oZK6IgV5Dcaj3DPb88ylYg5iF_kpeSUk7XDe9myzV2QfIjzY6_ibcSz2aiEGettJ-rjYowUhLh-JNZEjX4-9Fq6UvmOv6hU4x7GuLWywN8aW_xSYWtGRXjOwHvr7DhQ.jpg",
+      "image": "",
+      "thumbUrl": "",
       "publishedAt": "2026-12-29T18:58:23.000Z"
     },
     {
@@ -487,7 +500,7 @@
     {
       "id": "tg-Brawlstars-29f65ece84f9ab1c",
       "source": "tg:Brawlstars",
-      "tag": "UPDATE",
+      "tag": "EVENT",
       "verdict": "CONFIRMED",
       "title": "⏳ Last call for Brawl Vice! Finish the job and grab your cut before the season wraps up overnight 😎 💰 The Brawlidays Brawl Pass season starts tomorrow, December 3 🎄 The Advent C",
       "text": "⏳ Last call for Brawl Vice! Finish the job and grab your cut before the season wraps up overnight 😎 💰 The Brawlidays Brawl Pass season starts tomorrow, December 3 🎄 The Advent Calendar is already live until December 24, and in the December 10–16 week you can pick Rey or Ruby for FREE 👑",
@@ -496,19 +509,6 @@
       "image": "https://cdn1.telesco.pe/file/T5mUUqZKyLr5FozM2m_e288h3g3tni8SUMb-cUDp0Pv2z7im6anpj9EZFazQSQCBbkUGtCdVjUWFX5aNX69y0GX43eko4mQdjoiMo-X1vEGiTugcCLNdQbdsCaIghVTFiryE2qvhbXCmUhxiRLse3xUcfOu-b6-K0FPBAwP-z5wQUt7SunaVRX8pYDCuaOn8FHvGaUaHhUkBln7JVZK4FSNZELFRFkfMmv8GsDOcBxt6AWfLfOCBSCIKmUv8oUjum7rItAAKnH6Mu1krXe-iKvm8V1JNu_FHiA9MUMNA6qEwQiGxHOhLvvcswiF5J2yIkE7Upyny5gNQwRlZM7kDfg.jpg",
       "thumbUrl": "https://cdn1.telesco.pe/file/T5mUUqZKyLr5FozM2m_e288h3g3tni8SUMb-cUDp0Pv2z7im6anpj9EZFazQSQCBbkUGtCdVjUWFX5aNX69y0GX43eko4mQdjoiMo-X1vEGiTugcCLNdQbdsCaIghVTFiryE2qvhbXCmUhxiRLse3xUcfOu-b6-K0FPBAwP-z5wQUt7SunaVRX8pYDCuaOn8FHvGaUaHhUkBln7JVZK4FSNZELFRFkfMmv8GsDOcBxt6AWfLfOCBSCIKmUv8oUjum7rItAAKnH6Mu1krXe-iKvm8V1JNu_FHiA9MUMNA6qEwQiGxHOhLvvcswiF5J2yIkE7Upyny5gNQwRlZM7kDfg.jpg",
       "publishedAt": "2026-12-02T18:06:10.000Z"
-    },
-    {
-      "id": "yt-esports-38fae72543b084bf",
-      "source": "youtube:@BrawlStarsEsports",
-      "tag": "ESPORTS",
-      "verdict": "TRUE",
-      "title": "Forget the $1M World Finals, we’ve got more important debates to settle 😤 🫵 #BSWF26 #brawlstars",
-      "text": "Forget the $1M World Finals, we’ve got more important debates to settle",
-      "url": "https://www.youtube.com/shorts/5XMzX-GwCck",
-      "sourceUrl": "https://www.youtube.com/shorts/5XMzX-GwCck",
-      "image": "https://i2.ytimg.com/vi/5XMzX-GwCck/hqdefault.jpg",
-      "thumbUrl": "https://i2.ytimg.com/vi/5XMzX-GwCck/hqdefault.jpg",
-      "publishedAt": "2026-12-01T12:27:42.000Z"
     },
     {
       "id": "yt-main-6216d1dea427d052",
