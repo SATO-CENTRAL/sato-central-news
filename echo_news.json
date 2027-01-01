@@ -1,7 +1,7 @@
 {
   "source": "Brawl Stars",
-  "updatedAt": "2027-01-01T03:48:20.336Z",
-  "count": 43,
+  "updatedAt": "2027-01-01T06:56:24.688Z",
+  "count": 44,
   "items": [
     {
       "id": "tg-bravl_nuls_skachat-5cafae8105705707",
@@ -132,6 +132,19 @@
       "image": "https://cdn4.telesco.pe/file/KWw9A29uWn316lGfjNGzt9S96Q4BeeviffWTKYGySjHrvwRRTNf5vOsLWOfH31odHha2EOoYv50eaEjbFHckofDtOoXWwpxCJMVtxbn1WpeSHylAUeeKv639p50YhRNWq7KyZBbpqvvxno6lYoJoCKfMWcz5uT8fcI635tqawdGiFXU4SpzWuai2I5UnhZpgjheH4jYff_gGRm6Xl9Lv245xNWT0eW1TVrvdxTipVq7ppsESLS9FIwLFO8ZkpJe7OY3QFMPQcmtcrxPUuc-fgUSvsjIasJEMwdhhH0pr9-juB1nSY1ze158zWGZkV_1Ofrtrd3rsGQ7aMbRBStokFg.jpg",
       "thumbUrl": "https://cdn4.telesco.pe/file/KWw9A29uWn316lGfjNGzt9S96Q4BeeviffWTKYGySjHrvwRRTNf5vOsLWOfH31odHha2EOoYv50eaEjbFHckofDtOoXWwpxCJMVtxbn1WpeSHylAUeeKv639p50YhRNWq7KyZBbpqvvxno6lYoJoCKfMWcz5uT8fcI635tqawdGiFXU4SpzWuai2I5UnhZpgjheH4jYff_gGRm6Xl9Lv245xNWT0eW1TVrvdxTipVq7ppsESLS9FIwLFO8ZkpJe7OY3QFMPQcmtcrxPUuc-fgUSvsjIasJEMwdhhH0pr9-juB1nSY1ze158zWGZkV_1Ofrtrd3rsGQ7aMbRBStokFg.jpg",
       "publishedAt": "2026-12-29T11:28:19.000Z"
+    },
+    {
+      "id": "tg-bravl_nuls_skachat-53f524cea8ec8346",
+      "source": "tg:bravl_nuls_skachat",
+      "tag": "UPDATE",
+      "verdict": "UNVERIFIED",
+      "title": "Второго ящика не будет",
+      "text": "Если вы ждали бесплатный ящик бравлера по ссылке, то его не будет. Нам уже раздали один во время календаря, второго ящика до конца ивента не ожидается.",
+      "url": "https://t.me/bravl_nuls_skachat/880721",
+      "sourceUrl": "https://t.me/bravl_nuls_skachat/880721",
+      "image": "",
+      "thumbUrl": "",
+      "publishedAt": "2026-12-29T10:11:03.000Z"
     },
     {
       "id": "tg-bravl_nuls_skachat-ce1b6aabf3f62740",
