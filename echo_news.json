@@ -1,7 +1,7 @@
 {
   "source": "Brawl Stars",
-  "updatedAt": "2027-01-02T00:38:13.951Z",
-  "count": 50,
+  "updatedAt": "2027-01-02T03:38:42.750Z",
+  "count": 44,
   "items": [
     {
       "id": "tg-bravl_nuls_skachat-7d39598e9619a03a",
@@ -19,7 +19,7 @@
     {
       "id": "tg-bravl_nuls_skachat-d226cf39d4787921",
       "source": "tg:bravl_nuls_skachat",
-      "tag": "COMMUNITY",
+      "tag": "UPDATE",
       "verdict": "UNVERIFIED",
       "title": "Тир-листы меты от AshBS",
       "text": "AshBS опубликовал два тир-листа меты в Brawl Stars. В первом вы можете увидеть нынешнее состояние меты, а во втором списке креатор составил предикт меты после изменений баланса.",
@@ -41,45 +41,6 @@
       "image": "https://cdn4.telesco.pe/file/KcbSeZ4qRUER9XdPLMbIb5461AL4yIDARijK5Rxeyxhl6A3jh80LTNjwYw4vSznHSPZhZaqm0BSsScEIb7Uz85xzgTJJg-7G5pcAJXXOyjS6BxS-dHjSutZSjAZNF_G9bjRzxCxciTyLsgxp_dGSR5iYuZWPnPtwJfwGoZsOq0oQMmS14b9_164d02u9eKIxzd85ze1xnNHgCpqaaHaAviWJ6NH63q4CbAQtsMmWuSv9JAxEDc_uAcqjWE0ZQXzcshvUm28pXpQsAjjscaK-C5fpLk2ZfMVwRQsM-6BdQbBfC_17RK87CMzvn60akO3XFitPeLoq6bbszghqlJuZpQ.jpg",
       "thumbUrl": "https://cdn4.telesco.pe/file/KcbSeZ4qRUER9XdPLMbIb5461AL4yIDARijK5Rxeyxhl6A3jh80LTNjwYw4vSznHSPZhZaqm0BSsScEIb7Uz85xzgTJJg-7G5pcAJXXOyjS6BxS-dHjSutZSjAZNF_G9bjRzxCxciTyLsgxp_dGSR5iYuZWPnPtwJfwGoZsOq0oQMmS14b9_164d02u9eKIxzd85ze1xnNHgCpqaaHaAviWJ6NH63q4CbAQtsMmWuSv9JAxEDc_uAcqjWE0ZQXzcshvUm28pXpQsAjjscaK-C5fpLk2ZfMVwRQsM-6BdQbBfC_17RK87CMzvn60akO3XFitPeLoq6bbszghqlJuZpQ.jpg",
       "publishedAt": "2027-01-01T16:10:13.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-c0abfc2e4e270ded",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "UPDATE",
-      "verdict": "UNVERIFIED",
-      "title": "Волна банов",
-      "text": "Разработчики Brawl Stars провели волну банов. Под неё попали игроки, использующие моды.",
-      "url": "https://t.me/bravl_nuls_skachat/880738",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880738",
-      "image": "https://cdn4.telesco.pe/file/R6BwbW5pQEm2kEJYECJHhFBqc9vF0k4BY-us8QVS_HfnD5MrBr9hL1IOSFRhc3tiIRjl0QrW8hcRofbGs8C7PMgJutKKx0DFsoEfmcffgHCosYIzcwT33B-c_OLuwALYxONv1fazOrL5YcG2nOaqx2EEDFhRW8Kp6setNrAIA0EDraZQVg45VX3Ac1ZssUKVhRSKUFgwLev87unAvKMLwRo42Fv3_7oNGh9CRp9-3M9nn1r2eGDdhxzV4MVP55l2s-CyyuxPJ6wZM8_DjM2qhleZJmoa3Swe67Wo7mDOqo_XicucBxHODx2U3KX6d-rCj_XfDWbjhpmqUfT3GIbWFQ.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/R6BwbW5pQEm2kEJYECJHhFBqc9vF0k4BY-us8QVS_HfnD5MrBr9hL1IOSFRhc3tiIRjl0QrW8hcRofbGs8C7PMgJutKKx0DFsoEfmcffgHCosYIzcwT33B-c_OLuwALYxONv1fazOrL5YcG2nOaqx2EEDFhRW8Kp6setNrAIA0EDraZQVg45VX3Ac1ZssUKVhRSKUFgwLev87unAvKMLwRo42Fv3_7oNGh9CRp9-3M9nn1r2eGDdhxzV4MVP55l2s-CyyuxPJ6wZM8_DjM2qhleZJmoa3Swe67Wo7mDOqo_XicucBxHODx2U3KX6d-rCj_XfDWbjhpmqUfT3GIbWFQ.jpg",
-      "publishedAt": "2027-01-01T10:31:12.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-92772af73a58d6c9",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "EVENT",
-      "verdict": "UNVERIFIED",
-      "title": "Награды и босс Финкс",
-      "text": "Сегодня игроки могут получить 6 Призов Хаоса и 6 подарков за победы. Также доступен босс Финкс, за прохождение можно получить несколько дропов.",
-      "url": "https://t.me/bravl_nuls_skachat/880737",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880737",
-      "image": "https://cdn4.telesco.pe/file/OPrDsJ8n05zY2f2Up3_DCV04yPR629iw2xftQieWH2SkvJ_CCi2tQ0qN11lkdpjtoWGD9rO6oimIONramq8ylmFzrUPuVXdzVYlw11kg2T7voT7g4cie_vjUbT75zwyt3zDbglBwKG27M7_aV0qzYJAopzLnicXVxIa1PjpR7wagfFGFWjg5q3ve3oykQmx_0SQFim41MLKtVCoSAUkOR3esPcDeZv_eq3ODr8QeDl8snUVlOOHg1e8tbO7AHqShPY0Egx0aNLvE72T6ROyCUlh4gfoYI-JC49yNUfsE3c2Do08O7AVASchT8UCD3U3xucaqTvucUdNz0J7BS_eCFQ.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/OPrDsJ8n05zY2f2Up3_DCV04yPR629iw2xftQieWH2SkvJ_CCi2tQ0qN11lkdpjtoWGD9rO6oimIONramq8ylmFzrUPuVXdzVYlw11kg2T7voT7g4cie_vjUbT75zwyt3zDbglBwKG27M7_aV0qzYJAopzLnicXVxIa1PjpR7wagfFGFWjg5q3ve3oykQmx_0SQFim41MLKtVCoSAUkOR3esPcDeZv_eq3ODr8QeDl8snUVlOOHg1e8tbO7AHqShPY0Egx0aNLvE72T6ROyCUlh4gfoYI-JC49yNUfsE3c2Do08O7AVASchT8UCD3U3xucaqTvucUdNz0J7BS_eCFQ.jpg",
-      "publishedAt": "2027-01-01T08:03:59.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-5cafae8105705707",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "UPDATE",
-      "verdict": "UNVERIFIED",
-      "title": "Дата начала Game Show",
-      "text": "IShowSpeed под анонсом ивента написал, что активность с Game Show начнется 4 января. В Brawl Talk нам расскажут больше.",
-      "url": "https://t.me/bravl_nuls_skachat/880736",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880736",
-      "image": "https://cdn4.telesco.pe/file/BvUIE4371DiGadI-Ypy1kKkvAwpIkw25k5aZ55-SM4BVtkjauvcv4rG3a-Tz8I0Y50OxZPoyfD2Po8rocgPYZkf3BogassK00Hg-2ILMfgpvMToBfEi7Fclc17niPEq5VQXdIn20j6pe04F4r9udarcp5XfZrEb5dSco2I00zisv1TkkC_PHFsc115XUvnZWPLx2gjDTV3kDNc-TLW-nk5Vr4UwF5cUGVYgI0-ARR8BdzsSnxCZ6fzOFZlOx44Hk9XfRJGgiieB2xzLcAy1i0kdrai57BW9aV97ZtX56gnMQGfrWRVjLygly0jjPUjUaFLw3uAh7_ksmFpcJUYRBpw.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/BvUIE4371DiGadI-Ypy1kKkvAwpIkw25k5aZ55-SM4BVtkjauvcv4rG3a-Tz8I0Y50OxZPoyfD2Po8rocgPYZkf3BogassK00Hg-2ILMfgpvMToBfEi7Fclc17niPEq5VQXdIn20j6pe04F4r9udarcp5XfZrEb5dSco2I00zisv1TkkC_PHFsc115XUvnZWPLx2gjDTV3kDNc-TLW-nk5Vr4UwF5cUGVYgI0-ARR8BdzsSnxCZ6fzOFZlOx44Hk9XfRJGgiieB2xzLcAy1i0kdrai57BW9aV97ZtX56gnMQGfrWRVjLygly0jjPUjUaFLw3uAh7_ksmFpcJUYRBpw.jpg",
-      "publishedAt": "2026-12-31T19:17:48.000Z"
     },
     {
       "id": "tg-bravl_nuls_skachat-7e8d8f10a12cef11",
@@ -119,45 +80,6 @@
       "image": "",
       "thumbUrl": "",
       "publishedAt": "2026-12-31T09:35:56.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-1302a78c34e09e33",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "EVENT",
-      "verdict": "UNVERIFIED",
-      "title": "😄 Счастливый день для всех Сегодня все игроки могут получить 3 подарка и 3 Приза Старр. Забираем и продолжаем готовить салатики. 🌟 Brawl Stars",
-      "text": "😄 Счастливый день для всех Сегодня все игроки могут получить 3 подарка и 3 Приза Старр. Забираем и продолжаем готовить салатики. 🌟 Brawl Stars",
-      "url": "https://t.me/bravl_nuls_skachat/880732",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880732",
-      "image": "https://cdn4.telesco.pe/file/AdpIKfjAfPJt-TLbn8ERtiTDV5Ey1IbwAzT9Xz6kasoj8XqzGJKoOwLRGIpTflgVNnb5y5xdqgi9wrQf0I_qiqYxyHD0eoeK5cgIKUg8TsUNBHJrLe6xER0f_rcsB11ZP9fOQsj1FXnrmhUXJKsfp2GUWIIrOxDe5rEEE4rrxLhFBz7u8A3CK3WnjdiYjGle9LeZQVOVNpk7sMebqIa_cLZ5Mpm8b9pjqBbLqePhrNAgiDKXrtGL4ZBccBfIVMvv1JWlkS00qqYQ-esDhrp6QOw9cRKI08cY6yExvumlkEQrsP376JvK53jygsZ5uGFJ0O0EPigpdsSg1uz6ShwhvQ.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/AdpIKfjAfPJt-TLbn8ERtiTDV5Ey1IbwAzT9Xz6kasoj8XqzGJKoOwLRGIpTflgVNnb5y5xdqgi9wrQf0I_qiqYxyHD0eoeK5cgIKUg8TsUNBHJrLe6xER0f_rcsB11ZP9fOQsj1FXnrmhUXJKsfp2GUWIIrOxDe5rEEE4rrxLhFBz7u8A3CK3WnjdiYjGle9LeZQVOVNpk7sMebqIa_cLZ5Mpm8b9pjqBbLqePhrNAgiDKXrtGL4ZBccBfIVMvv1JWlkS00qqYQ-esDhrp6QOw9cRKI08cY6yExvumlkEQrsP376JvK53jygsZ5uGFJ0O0EPigpdsSg1uz6ShwhvQ.jpg",
-      "publishedAt": "2026-12-31T08:04:54.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-3e6fcbfbc52de35f",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "SKIN",
-      "verdict": "UNVERIFIED",
-      "title": "Пины скинов за блинги",
-      "text": "Пины скинов стали доступны за блинги в Brawl Stars.",
-      "url": "https://t.me/bravl_nuls_skachat/880729",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880729",
-      "image": "https://cdn4.telesco.pe/file/Qc2AoRcIgxYamxsQ4W2QCi1AbArST4KjzIaWwJ4lNT2FgYZz5d3RXX3X9GegonMXpxSJumVVoaWMdomk7AlmMnnYOSDpOAm1cwZ4xkD-tEwG6VztpszHehj7Y8VfMlx7B0LahCUoRuoeYqm8Qu5MnrSKN-ipcYEVL8HM-BkOOmG9HtKMY2aEIbf1D5tvMWOL4QttOzFmk_JTYc8s95Pz4zQa9kkx1pza92hY4Xg7f2NJGlwDlJhA2pjQRr9FkOVRb44wZgZOP94jdpEi5xZNI80gKqtMROl7icSrmW7ErhF60hDriGT547TmBqQAHhg0Xawu6w6dneuWv0wbdwRbpQ.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/Qc2AoRcIgxYamxsQ4W2QCi1AbArST4KjzIaWwJ4lNT2FgYZz5d3RXX3X9GegonMXpxSJumVVoaWMdomk7AlmMnnYOSDpOAm1cwZ4xkD-tEwG6VztpszHehj7Y8VfMlx7B0LahCUoRuoeYqm8Qu5MnrSKN-ipcYEVL8HM-BkOOmG9HtKMY2aEIbf1D5tvMWOL4QttOzFmk_JTYc8s95Pz4zQa9kkx1pza92hY4Xg7f2NJGlwDlJhA2pjQRr9FkOVRb44wZgZOP94jdpEi5xZNI80gKqtMROl7icSrmW7ErhF60hDriGT547TmBqQAHhg0Xawu6w6dneuWv0wbdwRbpQ.jpg",
-      "publishedAt": "2026-12-30T10:38:47.000Z"
-    },
-    {
-      "id": "tg-bravl_nuls_skachat-ccfb6b9673156005",
-      "source": "tg:bravl_nuls_skachat",
-      "tag": "EVENT",
-      "verdict": "UNVERIFIED",
-      "title": "😄 Последний день ивента Уже завтра завершится ранний доступ для Рэя и Руби, у вас есть последние 24 часа для отыгровки билетов. В Тире Старр бравлеры появятся после обновления. 🌟",
-      "text": "😄 Последний день ивента Уже завтра завершится ранний доступ для Рэя и Руби, у вас есть последние 24 часа для отыгровки билетов. В Тире Старр бравлеры появятся после обновления. 🌟 Brawl Stars",
-      "url": "https://t.me/bravl_nuls_skachat/880728",
-      "sourceUrl": "https://t.me/bravl_nuls_skachat/880728",
-      "image": "https://cdn4.telesco.pe/file/o_Z-iZUJOvaUAGPVTr4z-h3TNUBiw_qyMNtiL5Cy2mUsF7vJNIHWIA2ddY5JTwhNiCeiYHYGOZDqqu-tQYthYxSDputII7QQdoGDegxB0h2L2t0HvB7NQW9fKdDB-Nbyb62WJ2gwSb8vgnAZLKMGBMHQsl5S2uSMswnNfAzPK6BmPfwB8oMLXUK-NNJm2SH-_oknG_ojqW37b1Qu0E5WjqAhq3YQ4aqnWRWmJ1vZc2RO6Pv9RbdrDQfhBWg76qh_4es4T4m4iWuJJmBE3XnPH8KeBFY3bqwtLlXJoimtrMTOTslbxn1wy9pUAC-lxEhtFV5xRNkRZ3nDOmHyciKnFA.jpg",
-      "thumbUrl": "https://cdn4.telesco.pe/file/o_Z-iZUJOvaUAGPVTr4z-h3TNUBiw_qyMNtiL5Cy2mUsF7vJNIHWIA2ddY5JTwhNiCeiYHYGOZDqqu-tQYthYxSDputII7QQdoGDegxB0h2L2t0HvB7NQW9fKdDB-Nbyb62WJ2gwSb8vgnAZLKMGBMHQsl5S2uSMswnNfAzPK6BmPfwB8oMLXUK-NNJm2SH-_oknG_ojqW37b1Qu0E5WjqAhq3YQ4aqnWRWmJ1vZc2RO6Pv9RbdrDQfhBWg76qh_4es4T4m4iWuJJmBE3XnPH8KeBFY3bqwtLlXJoimtrMTOTslbxn1wy9pUAC-lxEhtFV5xRNkRZ3nDOmHyciKnFA.jpg",
-      "publishedAt": "2026-12-30T08:06:48.000Z"
     },
     {
       "id": "tg-bravl_nuls_skachat-3c9c3532c7d9cde8",
@@ -415,8 +337,8 @@
       "text": "Официальный свод правил Brawl Stars Championship 2027 уже доступен! В новом сезоне нас ждут два сплита (Весенний и Осенний), Brawl Cup и Мировой финал. Всё начнётся с турнира BSC Invitational 2027, который пройдет 16–17 января во всех четырёх регионах. Сможет ли NAVI защитить титул чемпионов мира, или корона достанется новой команде?",
       "url": "https://t.me/brawlstars/2311",
       "sourceUrl": "https://t.me/brawlstars/2311",
-      "image": "https://cdn1.telesco.pe/file/Jyi0hAOGAISIQuCtjvIelSzPw_bfgRL_hsu4Lh_4fS5teWZlsDlUeycS-8IhbfR7DR2Ge3mDDp9OzKjQmOVLlZ98e1T1PRfLhMpivBacQF8CfvOrV_aw0OB2LWnUpLnrhX6MEAnHGbtmezCMfVF4FdLrx6EJXoTB0fpFQzfwW9vYshPb9EozewsMS2AffaRYyy6BRdaVwbUQt3FQuvhl_sFz04Iqg8S8USjoixtWTvTw1DlUhBE_KQtazF7T3-eFk9D5rTZnF1MmXOcNpEiM4QdH7bdEuB-Hk5FzLkV49yBCplvj4lVfefiDEMMrmgGd2FUgPz_IvmbXuE-sX9aWcQ.jpg",
-      "thumbUrl": "https://cdn1.telesco.pe/file/Jyi0hAOGAISIQuCtjvIelSzPw_bfgRL_hsu4Lh_4fS5teWZlsDlUeycS-8IhbfR7DR2Ge3mDDp9OzKjQmOVLlZ98e1T1PRfLhMpivBacQF8CfvOrV_aw0OB2LWnUpLnrhX6MEAnHGbtmezCMfVF4FdLrx6EJXoTB0fpFQzfwW9vYshPb9EozewsMS2AffaRYyy6BRdaVwbUQt3FQuvhl_sFz04Iqg8S8USjoixtWTvTw1DlUhBE_KQtazF7T3-eFk9D5rTZnF1MmXOcNpEiM4QdH7bdEuB-Hk5FzLkV49yBCplvj4lVfefiDEMMrmgGd2FUgPz_IvmbXuE-sX9aWcQ.jpg",
+      "image": "",
+      "thumbUrl": "",
       "publishedAt": "2026-12-18T18:04:54.000Z"
     },
     {
@@ -571,8 +493,8 @@
       "text": "⏳ Last call for Brawl Vice! Finish the job and grab your cut before the season wraps up overnight 😎 💰 The Brawlidays Brawl Pass season starts tomorrow, December 3 🎄 The Advent Calendar is already live until December 24, and in the December 10–16 week you can pick Rey or Ruby for FREE 👑",
       "url": "https://t.me/brawlstars/2302",
       "sourceUrl": "https://t.me/brawlstars/2302",
-      "image": "",
-      "thumbUrl": "",
+      "image": "https://cdn1.telesco.pe/file/dX3iOhflYH6bQDN1h-nstDvlEF3nGiVYUGFQxDEF53VmBakWICrrGsEDJC8Wh72eBQDGOOzBTpatBhv0yVHd3Y3rRHKMaB-BdiColV7_QhJOQpmuz4Ah6rhKGTrUxqwXrfWFfjjn9jd4nIEyiSqgUHTQw9z2tbux4MI-Oh4VidgK88bRvh5Yreq-qmwZ5-OkllMJyYpvTjlsQBOXY8R0j10ZJlIhrOXHLIaKpo0eKpN7rdAS_xbXLeCQwILpUk-30FIjXyfXyJlr5mAbNr0gRWp7UQQcR1wkYRX-c4XO3zOaHlQeZT21v2Ujwp-vxYhmfLgftjk1C2eZkpjIDhinGg.jpg",
+      "thumbUrl": "https://cdn1.telesco.pe/file/dX3iOhflYH6bQDN1h-nstDvlEF3nGiVYUGFQxDEF53VmBakWICrrGsEDJC8Wh72eBQDGOOzBTpatBhv0yVHd3Y3rRHKMaB-BdiColV7_QhJOQpmuz4Ah6rhKGTrUxqwXrfWFfjjn9jd4nIEyiSqgUHTQw9z2tbux4MI-Oh4VidgK88bRvh5Yreq-qmwZ5-OkllMJyYpvTjlsQBOXY8R0j10ZJlIhrOXHLIaKpo0eKpN7rdAS_xbXLeCQwILpUk-30FIjXyfXyJlr5mAbNr0gRWp7UQQcR1wkYRX-c4XO3zOaHlQeZT21v2Ujwp-vxYhmfLgftjk1C2eZkpjIDhinGg.jpg",
       "publishedAt": "2026-12-02T18:06:10.000Z"
     },
     {
@@ -610,8 +532,8 @@
       "text": "🍜 Another Kenji event is LIVE until December 1! All three NanoPowers are back for every Brawler in modes with the modifier, plus Katana Kingdom Boss Fights: Kenji Boss (Nov 26–27) and Nori Boss (Nov 28–29) ⚔️ Your votes are in: Kenji's new arm and the Katana Kingdom changes you picked are live in-game 💪",
       "url": "https://t.me/brawlstars/2297",
       "sourceUrl": "https://t.me/brawlstars/2297",
-      "image": "https://cdn1.telesco.pe/file/oiH18kVe_rByCR6zSFn-JzdbFwGt8UYXu_FlirAjupwrmT8bKWukkC3yr1UgOCsS_8ytAAM-HSiEk_-JGH7GJ_g4WXhWvMunPRe1Oi1zxC6e_yVRqMnNPJm_fd0TbCKENFEWwOwCkerg5-z_FJU1dxm3njZqClmdGrujeKrWiiRtsVTKJgueprd1NsjTa6KAovrngYcUPCSzIxA9Or2FWc8r1OZNevV1ETykJRO4BSv-dB9ixONVp6vbMKqQkXZzxuoI7k6_0HD2IqoybJUSzR2tO_5p96uBoupWco5_9sHN0AxOsaszElfb4xz8j2VVEYu9ZH3wspUDXOGtGwh-Kw.jpg",
-      "thumbUrl": "https://cdn1.telesco.pe/file/oiH18kVe_rByCR6zSFn-JzdbFwGt8UYXu_FlirAjupwrmT8bKWukkC3yr1UgOCsS_8ytAAM-HSiEk_-JGH7GJ_g4WXhWvMunPRe1Oi1zxC6e_yVRqMnNPJm_fd0TbCKENFEWwOwCkerg5-z_FJU1dxm3njZqClmdGrujeKrWiiRtsVTKJgueprd1NsjTa6KAovrngYcUPCSzIxA9Or2FWc8r1OZNevV1ETykJRO4BSv-dB9ixONVp6vbMKqQkXZzxuoI7k6_0HD2IqoybJUSzR2tO_5p96uBoupWco5_9sHN0AxOsaszElfb4xz8j2VVEYu9ZH3wspUDXOGtGwh-Kw.jpg",
+      "image": "",
+      "thumbUrl": "",
       "publishedAt": "2026-11-24T18:09:56.000Z"
     },
     {
@@ -623,8 +545,8 @@
       "text": "🏆 NAVI are the 2026 Brawl Stars World Champions! From the Last Chance Qualifier to the top of the world, they beat FUT Esports 4-3 in a Grand Final that went to the very last set in Tokyo 😱 $450,000 goes to the new champs 💰",
       "url": "https://t.me/brawlstars/2296",
       "sourceUrl": "https://t.me/brawlstars/2296",
-      "image": "",
-      "thumbUrl": "",
+      "image": "https://cdn1.telesco.pe/file/fj4XF3xU-G-PDzJfa7F_fTihb6H3U_kN4PZK94Xty3ok9XNnpPeitM6G0p5dEArtuS5rR7MekVlWtRT-vhFLt7lOtWer68edO9mnpj2kuWDQ-kusnu4Fr9cwjsVJmyuI5rY6SGyq40mpXOemSB7Nr0Ct6ToaaeRZVcLsLPHqEul0eswZ1UFo17-Lr8LBQ6AEY1ogIMNZGqYqouNr-OlKj4R5n3sjKC95KQKUovWf45XgVC40aEfVBPsbM7t_tNHLXVIz09MCUcxHTjBVEBIjDCQdk3oH6juX5ZfNnZPi8pyYV9rLJkxtqP9mV5Ag9euCS4L9eKemOYdqpj_LD25y3g.jpg",
+      "thumbUrl": "https://cdn1.telesco.pe/file/fj4XF3xU-G-PDzJfa7F_fTihb6H3U_kN4PZK94Xty3ok9XNnpPeitM6G0p5dEArtuS5rR7MekVlWtRT-vhFLt7lOtWer68edO9mnpj2kuWDQ-kusnu4Fr9cwjsVJmyuI5rY6SGyq40mpXOemSB7Nr0Ct6ToaaeRZVcLsLPHqEul0eswZ1UFo17-Lr8LBQ6AEY1ogIMNZGqYqouNr-OlKj4R5n3sjKC95KQKUovWf45XgVC40aEfVBPsbM7t_tNHLXVIz09MCUcxHTjBVEBIjDCQdk3oH6juX5ZfNnZPi8pyYV9rLJkxtqP9mV5Ag9euCS4L9eKemOYdqpj_LD25y3g.jpg",
       "publishedAt": "2026-11-22T18:08:52.000Z"
     },
     {
